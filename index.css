@@ -1,0 +1,21 @@
+#heading {
+color: cadetblue;
+}
+
+#parent{
+background-color: chartreuse;
+width: 50%;
+}
+#root{
+    background-color: grey;
+}
+
+#h1{
+    background-color: blueviolet;
+}
+#h2{
+    background-color:aquamarine
+}
+#h3{
+    background-color: rgb(43, 226, 168);
+}
